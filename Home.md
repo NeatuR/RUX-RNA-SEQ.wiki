@@ -1,7 +1,7 @@
 ## Predict novel transcripts in the "dark" regions of the genome with
 
 <p align="center">
-  <img src="https://github.com/NeatuR/RUX-RNA-SEQ/blob/master/figures/log.gif">
+  <img width= "350" src="https://github.com/NeatuR/RUX-RNA-SEQ/blob/master/figures/log.gif">
 </p>
 
 
