@@ -1,4 +1,4 @@
-# Predict novel transcripts in the "dark" regions with
+## Predict novel transcripts in the "dark" regions with
 
 <p align="center">
   <img src="https://github.com/NeatuR/RUX-RNA-SEQ/blob/master/figures/log.gif">
