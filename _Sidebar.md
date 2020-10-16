@@ -1,6 +1,7 @@
 **INTRO**
 
 * [Home](https://github.com/NeatuR/RUX-RNA-SEQ/wiki)
+* [Project Preview](https://github.com/NeatuR/RUX-RNA-SEQ/wiki/Preview)
 
 **Results and Discussion**
 
