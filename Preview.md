@@ -6,6 +6,6 @@ DNA is made out of protein-coding regions and non-coding regions. Protein-coding
 
 ![](https://github.com/NeatuR/RUX-RNA-SEQ/blob/master/figures/epigenetics.jpg)
 
-In short, our method: 
+In short, RNA-SEQ: 
 
 ![](https://github.com/NeatuR/RUX-RNA-SEQ/blob/master/figures/rna_seq.jpg)
